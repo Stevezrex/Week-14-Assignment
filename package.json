@@ -1,0 +1,7 @@
+{
+  "name": "bright-day-week14",
+  "version": "1.0.0",
+  "dependencies": {
+    "@netlify/blobs": "11.1.9"
+  }
+}
